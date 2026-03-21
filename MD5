@@ -1,6 +1,6 @@
 7e2ab16de73b5620375c77b41db235f2 *ChangeLog
-51af54ba9bacde4ccf8070178035de0e *DESCRIPTION
-bbd405e7f5e933bdd8e8a7b0e0ab049f *NAMESPACE
+0984a8d2d2453de93d54d31aa543501e *DESCRIPTION
+3527edee9a247ae7df3c503e0cab0eb4 *NAMESPACE
 84e9a92d1136398830760b213ebb0bb2 *NEWS.md
 6b677d2c1862d14d17ab0760f9760dcc *R/PI2newick.R
 fd53860b4e91f429bae0cc7812f14db1 *R/RV.randtest.R
@@ -38,6 +38,7 @@ f7acf30bfc290b0ae2bf4784c05004b4 *R/dist.ktab.R
 450778247278a7850aefbd03df04c018 *R/divcmax.R
 714dea01813951643304aadc854de372 *R/dotchart.phylog.R
 0a8e99eac4441bae188ee5143f1dd391 *R/dotcircle.R
+d26d15a9e2e73bd58d42836c8bb36e1d *R/dpcaiv.R
 0f7ec8f057e161d3d741e09a6a23e62b *R/dpcoa.R
 f9e6fc44a81ba89bd227b4aa618d49e2 *R/dudi.R
 4f43685caa4af31a7428e0cb7c04ea65 *R/dudi.acm.R
@@ -77,7 +78,7 @@ eb9fd47df55510b979820e3f3e528aab *R/ktab.list.dudi.R
 9d4a9f10a538cbf896a72535ea0961b3 *R/ktab.match2ktabs.R
 d7b3319992f78918e90fcd49bf16e23e *R/ktab.within.R
 54a51a200bd20d4df14bcf8391846fe1 *R/lingoes.R
-9f15bc8060149b6d5b4212a171c62f5d *R/loocv.R
+39b19b73ec29a0a606f5dbaedb9dbb10 *R/loocv.R
 7c9b31220f7e9d420fd4bbc3bcb48c0a *R/mantel.randtest.R
 1d10f95fe4a35f3e07bbc98058cbb8e0 *R/mantel.rtest.R
 9441d80993ecf13d071c1229d4b09be8 *R/mbpcaiv.R
@@ -95,7 +96,7 @@ c1e78e310e6e2bc4466825be29723bec *R/mstree.R
 e66347d5ded70e8e4e7813992cc61db1 *R/originality.R
 7c620ff15de3a522657ee10b9414a037 *R/orthobasis.R
 52df470901b1a35dd9378980772f58b9 *R/p.adjust.4thcorner.R
-78c53ababab0da2048d71a0defce6bc1 *R/pcaiv.R
+0dd7ab3315a29a86746056de6f4dc64e *R/pcaiv.R
 dffaba6fbf68da68074c6b00f1cc24fa *R/pcaivortho.R
 9c5939393dc9d930a76ed5198ca13dbb *R/pcoscaled.R
 7fb5aae46168406971e84d0ab89029fc *R/phylog.R
@@ -178,15 +179,15 @@ c3e87c6f6f8239a62e083de02646648c *R/suprow.pta.R
 86ade522f518bf2f86527fdd34fc488d *R/uniquewt.df.R
 bd47f11adebf50e00c5b5e8f2e3c97ed *R/utilities.R
 1a853d4301b21bd7226c03f582b6bbb1 *R/variance.phylog.R
-192ca322d35b4f9bbbc362a1615e089b *R/varipart.R
+468a6f0358fb75ba73c7a6f984246486 *R/varipart.R
 db370f44fef4897b1276d1d632ff6741 *R/wca.R
 3416ced1e9bc3cc4a84ab074495c07e9 *R/wca.coinertia.R
 761872ff06f55885ff92ebe796367318 *R/wca.rlq.R
 ae76386dca7368d10a0fe45f5359b695 *R/withinpca.R
 6dc08edd27a3613101e7d5cb8a8fd166 *R/witwit.R
 3eb19b7d28994f4a752432a36ffa9ed7 *R/witwitsepan.R
-76161b65639451c966be75488458b3c3 *build/partial.rdb
-06714154697d93baea41ed4338f0499e *build/vignette.rds
+f51ba7c8bc94d8cf1fd072b85c6e53ab *build/partial.rdb
+68f3ab60b65ac57ac2725b99976e5ec2 *build/vignette.rds
 c06998c47095079d17dd3cd12e08a21e *data/abouheif.eg.rda
 e0cd641217952ecfc5a848b94eba4c09 *data/acacia.rda
 2ca97a8b530f94fc412e0ba8d1967934 *data/aminoacyl.rda
@@ -301,7 +302,7 @@ d405ab13c699b4ee8333f300ed1785e0 *inst/CITATION
 b9c67c052ba52310891a09305126ed78 *inst/WORDLIST
 f937eb6ad4b61f11e2a2e571799d8f67 *inst/doc/faq.R
 3d9c843cd6a6e53516dcf80f84f93f66 *inst/doc/faq.Rmd
-d038117e5e6f45d586cea123301fd404 *inst/doc/faq.html
+bc7daaaefd3705f73456578fb2884c3b *inst/doc/faq.html
 9848ec52ab689671c28fe64a1992d0ae *inst/include/ade4libCpp.h
 6e11f5f8999c3cb18aea986c14426103 *inst/pictures/atyacarto.pnm
 f8676a09ca611ef2516423a53906ee00 *inst/pictures/atyadigi.pnm
@@ -392,6 +393,7 @@ a4232d9158466c1e2dc9a8052a82ba82 *man/dist.neig.Rd
 339344fbce5bd0c61335905b96f56f8e *man/dotchart.phylog.Rd
 0176997c403c432a383e50bc1be21167 *man/dotcircle.Rd
 8678be67589a18ccb09cbdb3e9d91b19 *man/doubs.Rd
+f58024e711fd7448577c759e4c45cf1e *man/dpcaiv.Rd
 6bf1dae5e7ff35dc6b82855aa0c5212c *man/dpcoa.Rd
 5cb31aacec4e5a5cedf8dc73f63e0a11 *man/dudi.Rd
 48c88109b49496de6fc3ae2258e53624 *man/dudi.acm.Rd
@@ -450,7 +452,7 @@ ab8a36023c98addf300753ed0d827d7c *man/ktab.match2ktabs.Rd
 8079d383b8fe439a05b5327598c2d8c0 *man/lascaux.Rd
 a60aec1e73f6e5e44469dc5cae1b6515 *man/lingoes.Rd
 d4c0558a22707b775e0ff79c7771adf3 *man/lizards.Rd
-f85bc0c01d7746cd1934b1fcdfc3d9b4 *man/loocv.bca.Rd
+350d29ce98cc52016e44ed15ff8473e1 *man/loocv.bca.Rd
 b4d677fe878fa6fb07dadffda2a43143 *man/loocv.discrimin.Rd
 5cf146997be39bf057accb22b9c5e9e4 *man/loocv.dudi.Rd
 ffb4c26da7697a5ed7b1e1edec99d13e *man/macaca.Rd
@@ -489,7 +491,7 @@ d9c4a1e91ba04f2a2eb913dd6d2fa695 *man/olympic.Rd
 379903c55f52fde22eaafe09521c9386 *man/ours.Rd
 f9b9b774c9a3c9e21f9f29744a8df996 *man/palm.Rd
 768133bce2da5715356183b211eb76f5 *man/pap.Rd
-b33e7fc3381597afc498baead8ca5047 *man/pcaiv.Rd
+bf31bbf157e956d2d6879e48f07b7c13 *man/pcaiv.Rd
 0fd2c833f564dc8b178b8328c0573d70 *man/pcaivortho.Rd
 e5af7e7dca04d7a7914bdae08c680c55 *man/pcoscaled.Rd
 86be0dd011360bc72795f67d8b00f967 *man/pcw.Rd
@@ -594,7 +596,7 @@ fc6642ac2232b0d4203eac93cea1ff4f *man/triangle.class.Rd
 e852befdc36a81e8785d75b7cf4c0f1e *man/ungulates.Rd
 77ba948fc7720a971e8c3724e0f0a023 *man/uniquewt.df.Rd
 990dce46e5096ae2710a21272b40cbfe *man/variance.phylog.Rd
-5fbcc474905e7d46e7ff869ddf00b502 *man/varipart.Rd
+9c80243187b3e210637b8d6346c5eb53 *man/varipart.Rd
 372e913ee4047f657aa2a7cdf62c3280 *man/vegtf.Rd
 ba7ac081a6b0ab9ad0dcd1fe5671a2d5 *man/veuvage.Rd
 a3ccc8e6573ad31ec2fb8e5daf6bddc4 *man/wca.Rd
@@ -622,4 +624,5 @@ cb7dc9ae81c3fab35fd5dfca1946ac5b *src/testamova.c
 e076cea18e7ee8f858376b48061a7fdf *src/testrlq.c
 8a604cec2e96f73cd96c55281b88a466 *src/tests.c
 b662a196180df49b0cf0e76f0f1b8279 *src/testsCpp.cpp
+6d5cf29fd380c7909ad7d44c6d0c2482 *vignettes/ade4_with_ggplot2.html
 3d9c843cd6a6e53516dcf80f84f93f66 *vignettes/faq.Rmd

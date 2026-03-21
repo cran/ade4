@@ -1,5 +1,5 @@
 Package: ade4
-Version: 1.7-23
+Version: 1.7-24
 Title: Analysis of Ecological Data: Exploratory and Euclidean Methods
         in Environmental Sciences
 Authors@R: c(
@@ -30,10 +30,11 @@ URL: https://adeverse.github.io/ade4/, http://pbil.univ-lyon1.fr/ADE-4/
 BugReports: https://github.com/adeverse/ade4/issues
 Encoding: UTF-8
 NeedsCompilation: yes
-Packaged: 2025-02-14 13:27:05 UTC; siberchicot
-Author: Stéphane Dray [aut] (<https://orcid.org/0000-0003-0153-1105>),
-  Anne-Béatrice Dufour [aut] (<https://orcid.org/0000-0002-9339-4293>),
-  Jean Thioulouse [aut] (<https://orcid.org/0000-0001-7664-0598>),
+Packaged: 2026-03-20 20:48:45 UTC; siberchicot
+Author: Stéphane Dray [aut] (ORCID: <https://orcid.org/0000-0003-0153-1105>),
+  Anne-Béatrice Dufour [aut] (ORCID:
+    <https://orcid.org/0000-0002-9339-4293>),
+  Jean Thioulouse [aut] (ORCID: <https://orcid.org/0000-0001-7664-0598>),
   Daniel Chessel [ant],
   Thibaut Jombart [ctb],
   Sandrine Pavoine [ctb],
@@ -42,8 +43,8 @@ Author: Stéphane Dray [aut] (<https://orcid.org/0000-0003-0153-1105>),
   Daniel Borcard [ctb],
   Pierre Legendre [ctb],
   Stéphanie Bougeard [ctb],
-  Aurélie Siberchicot [ctb, cre]
-    (<https://orcid.org/0000-0002-7638-8318>)
+  Aurélie Siberchicot [ctb, cre] (ORCID:
+    <https://orcid.org/0000-0002-7638-8318>)
 Maintainer: Aurélie Siberchicot <aurelie.siberchicot@univ-lyon1.fr>
 Repository: CRAN
-Date/Publication: 2025-02-14 14:20:02 UTC
+Date/Publication: 2026-03-21 03:30:02 UTC
